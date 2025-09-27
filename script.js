@@ -542,7 +542,7 @@ class StudyPlanner {
 
       const isCurrentMonth = date.getMonth() === this.currentMonth;
       const isToday = date.toDateString() === today.toDateString();
-      
+
       // Create timezone-safe date string
       const dateString = this.getLocalDateString(date);
       const hasTasks = this.getTasksForDateString(dateString).length > 0;
@@ -593,8 +593,8 @@ class StudyPlanner {
   // Helper function to get local date string without timezone issues
   getLocalDateString(date) {
     const year = date.getFullYear();
-    const month = String(date.getMonth() + 1).padStart(2, '0');
-    const day = String(date.getDate()).padStart(2, '0');
+    const month = String(date.getMonth() + 1).padStart(2, "0");
+    const day = String(date.getDate()).padStart(2, "0");
     return `${year}-${month}-${day}`;
   }
 
